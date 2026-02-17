@@ -46,3 +46,6 @@ next-env.d.ts
 debug_image.ts
 test_*.ts
 test_*.js
+
+# clerk configuration (can include secrets)
+/.clerk/
